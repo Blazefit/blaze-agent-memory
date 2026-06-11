@@ -7,9 +7,9 @@
 
 **Public Address:** `J2ia1qJaVB6zEj7tASQbRxp9NSHC2k3gBSqSTCSKdrGe`
 
-**Private Key (Base58):** `3PabPJveuvF1Y5pQQLmA4Nv4EjQ4AfWzfYDcrFL2JGvAXGeT1RyFuiajJFGB3Uu7Y5EAkV7dNGJWand4A18yaycz`
+**Private Key (Base58):** `<REDACTED — COMPROMISED, this keypair must be abandoned; never store private keys in a repo. Use an env var / OS keychain / secrets manager.>`
 
-**Secret Key (Array):** `[119,129,99,227,191,198,143,61,128,172,16,78,40,97,233,211,202,163,59,12,158,44,75,48,94,9,90,207,234,92,86,148,253,7,66,209,244,61,70,125,107,58,84,75,7,214,89,99,69,129,139,0,5,163,254,160,233,47,143,87,203,67,47,143]`
+**Secret Key (Array):** `<REDACTED — COMPROMISED, this keypair must be abandoned; never store private keys in a repo. Use an env var / OS keychain / secrets manager.>`
 
 ## Usage
 
@@ -20,9 +20,9 @@ This wallet is for:
 
 ## Security
 
-- Keep private key secure
-- Only fund with small amounts needed for operations
-- This is a hot wallet for operational use, not long-term storage
+- **COMPROMISED:** this keypair was committed to a PUBLIC repo and must be treated as fully exposed. Move any balance to a brand-new wallet and abandon this keypair forever.
+- Never store a private key in any repo. Use an env var (e.g. `SOLANA_PRIVATE_KEY`) loaded from an OS keychain or secrets manager.
+- This was a hot wallet for operational use, not long-term storage.
 
 ## Current Balance
 

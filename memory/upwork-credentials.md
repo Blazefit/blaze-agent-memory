@@ -1,7 +1,7 @@
 # Upwork Credentials
 
 - **Email:** cosdaneelolivaw@gmail.com
-- **Password:** rjf4gM%uq8qDz2Jb
+- **Password:** `<REDACTED — COMPROMISED, rotate on Upwork and anywhere reused; store in a password manager>`
 - **Name:** Jason Anderson
 - **Country:** United States
 - **Created:** 2026-02-11
